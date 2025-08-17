@@ -1,0 +1,45 @@
+.dashboard-container {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 40px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.dashboard-container h2 {
+  color: #0057b7;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.dashboard-links {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.dashboard-links a {
+  display: inline-block;
+  background-color: #0057b7;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.dashboard-links a:hover {
+  background-color: #003f8a;
+}
+
+.logout-btn {
+  background-color: #dc3545 !important;
+}
+
+.logout-btn:hover {
+  background-color: #a71d2a !important;
+}
